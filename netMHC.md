@@ -1,0 +1,73 @@
+# General overview
+
+A general overview can be found here: http://www.cbs.dtu.dk/services/NetMHC/versions.php 
+ 
+
+# netMHC-1.0
+
+## References
+
+**Sensitive quantitative predictions of peptide-MHC binding by a 'Query by Committee' artificial neural network approach.** Buus S, Lauemoller SL, Worning P, Kesmir C, Frimurer T, Corbet S, Fomsgaard A, Hilden J, Holm A, Brunak S. Tissue Antigens., 62:378-84, 2003.
+
+http://www.ncbi.nlm.nih.gov/pubmed/14617044
+
+## Method
+
+# netMHC-2.0 
+
+## References
+
+**Reliable prediction of T-cell epitopes using neural networks with novel sequence representations.** Nielsen M, Lundegaard C, Worning P, Lauemoller SL, Lamberth K, Buus S, Brunak S, Lund O. Protein Sci., 12:1007-17, 2003
+
+http://www.ncbi.nlm.nih.gov/pubmed/12717023
+
+**Improved prediction of MHC class I and class II epitopes using a novel Gibbs sampling approach.**
+Nielsen M, Lundegaard C, Worning P, Hvid CS, Lamberth K, Buus S, Brunak S, Lund O.
+Bioinformatics, 20(9):1388-97, 2004. 
+
+http://www.ncbi.nlm.nih.gov/pubmed/14962912
+
+## Method
+
+**Features:** 
+conventional sparse encoding: 9x20 = 180 features 
+BLOSUM50 encoding: 9x20 = 180 features
+Gibbs sampling: 9 features (optional: for comb II) 
+
+**Model:** 
+conventional 3-layer FFN with 2-10 hidden units
+
+ 
+# netMHC-3.0
+
+## References
+
+**Accurate approximation method for prediction of class I MHC affinities for peptides of length 8, 10 and 11 using prediction tools trained on 9mers.** Lundegaard C, Lund O, Nielsen M. Bioinformatics, 24(11):1397-98, 2008.
+
+http://bioinformatics.oxfordjournals.org/content/24/11/1397
+
+**NetMHC-3.0: accurate web accessible predictions of human, mouse and monkey MHC class I affinities for peptides of length 8-11** Lundegaard C, Lamberth K, Harndahl M, Buus S, Lund O, Nielsen M. Nucleic Acids Res. 1;36(Web Server issue):W509-12. 2008
+
+http://www.ncbi.nlm.nih.gov/pubmed/18463140
+
+## Method
+
+# netMHC-4.0
+
+## References
+
+**Gapped sequence alignment using artificial neural networks: application to the MHC class I system.** Andreatta M, Nielsen M. Bioinformatics (2015)
+
+http://www.ncbi.nlm.nih.gov/pubmed/26515819
+
+## Method
+
+**Features:** 
+9 mer reduction & conventional sparse encoding: 9x20 =180 features
+9 mer reduction  & BLOSUM encoding: 9x20 =180 features  
+deletion or insertion length of the 9 mer reduction
+length & composition of PFR (peptide flanking region)
+peptide length L: L \leq 8, L = 9, L = 10, L \geq 11
+ 
+**Model:** 
+conventional 3-layer FFN with 5 hidden units  
