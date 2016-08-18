@@ -45,7 +45,12 @@ conventional 3-layer FFN with 2-10 hidden units
 
 * second round of training is done all 528 peptides using parameter of first round. 
 
+* performance measured PCC (Pearson correlation coefficient)
 
+* balanced training: there is an over representation of low and non-binders. One partitions training data into N bins such that i-th bin contains peptides with log-transformed binding affinity between (i-1)/N and i/N. The data from each bin is presented to the NN with equal frequency. 
+
+* For each test/ training split, NN with 2,3,4,6,8 and 10 hidden neurons are tested, and different number of bins (1,2, 3, 4 and 5). The NN with highest performance was selected. 
+  
 ## Data 
 
  
