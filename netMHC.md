@@ -37,6 +37,17 @@ Gibbs sampling: 9 features (optional: for comb II)
 **Model:** 
 conventional 3-layer FFN with 2-10 hidden units
 
+**Training**
+
+* first round of training:
+ * trained on 428 of the 528 peptides (Buus data set)
+ * 5-fold cross validation on 428 peptides: the splitting is such that each fold has same distribution of high, low, non-binding peptides. test set being used for stopping criteria. 
+
+* second round of training is done all 528 peptides using parameter of first round. 
+
+
+## Data 
+
  
 # netMHC-3.0
 
