@@ -49,7 +49,7 @@ conventional 3-layer FFN with 2-10 hidden units
 
 * balanced training: there is an over representation of low and non-binders. One partitions training data into N bins such that i-th bin contains peptides with log-transformed binding affinity between (i-1)/N and i/N. The data from each bin is presented to the NN with equal frequency. 
 
-* For each test/ training split, NN with 2,3,4,6,8 and 10 hidden neurons are tested, and different number of bins (1,2, 3, 4 and 5). The NN with highest performance was selected. 
+* For each test/ training split, NN with H (= 2,3,4,6,8 or 10) hidden neurons are tested, and different number of bins N (= 1,2, 3, 4 or 5). For each split, the pair (H,N) with best PCC performance is selected. Say for split i, the model M_i = (H_i,N_i) was being selected, then the ensemble resulting from this cross-validation is the model that the arithmetic mean of M_1, ..., M_5. Afterwards that model is being trained in the second round on the 528 peptides.     
   
 ## Data 
 
