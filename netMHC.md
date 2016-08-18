@@ -30,9 +30,9 @@ http://www.ncbi.nlm.nih.gov/pubmed/14962912
 ## Method
 
 **Features:** 
-conventional sparse encoding: 9x20 = 180 features 
-BLOSUM50 encoding: 9x20 = 180 features
-Gibbs sampling: 9 features (optional: for comb II) 
+* conventional sparse encoding: 9x20 = 180 features 
+* BLOSUM50 encoding: 9x20 = 180 features
+* Gibbs sampling: 9 features (optional: for comb II) 
 
 **Model:** 
 conventional 3-layer FFN with 2-10 hidden units
@@ -79,11 +79,11 @@ http://www.ncbi.nlm.nih.gov/pubmed/26515819
 ## Method
 
 **Features:** 
-9 mer reduction & conventional sparse encoding: 9x20 =180 features
-9 mer reduction  & BLOSUM encoding: 9x20 =180 features  
-deletion or insertion length of the 9 mer reduction
-length & composition of PFR (peptide flanking region)
-peptide length L: L \leq 8, L = 9, L = 10, L \geq 11
+* 9 mer reduction & conventional sparse encoding: 9x20 =180 features
+* 9 mer reduction  & BLOSUM encoding: 9x20 =180 features  
+* deletion or insertion length of the 9 mer reduction
+* length & composition of PFR (peptide flanking region)
+* peptide length L: L \leq 8, L = 9, L = 10, L \geq 11
  
 **Model:** 
 conventional 3-layer FFN with 5 hidden units  
