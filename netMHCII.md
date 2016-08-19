@@ -94,22 +94,20 @@ for each of the 5 architectures, we run 10 trainings with different initial conf
 
 ###Evaluation
 
-All comparisons are made using one-tailed binomial tests (p-values less than 0.05 were taken to be significant)
-
-previous methods included in the evaluation: SMM -align, TEPITOPE
+* All comparisons are made using one-tailed binomial tests (p-values less than 0.05 were taken to be significant).Previous methods included in the evaluation: SMM -align, TEPITOPE
 
 We compare variations of the above mentioned method:
 
-NN: standard NN- based method
+* NN: standard NN- based method
 
-NN-W: NN- based method including data redundancy step-size rescaling
+* NN-W: NN- based method including data redundancy step-size rescaling
 
-NN-P1: NN-based method including PSSM-P1 amino acid encoding
+* NN-P1: NN-based method including PSSM-P1 amino acid encoding
 
-NN-W-P1: NN-based method including both the data redundancy step-size rescaling as well as the PSSM-P1 amino acid encoding
+* NN-W-P1: NN-based method including both the data redundancy step-size rescaling as well as the PSSM-P1 amino acid encoding
 
-NN-xPFR: NN-W-P1 method excluding peptide-flanking residue encoding
+* NN-xPFR: NN-W-P1 method excluding peptide-flanking residue encoding
 
-NN- align methods (0.80-0.81 depending how average is taken and which alleles are taken into account) outperform SMM-align methods (0.75-0.78 depending how average is taken and which alleles are taken into account) and TEPITOPE (0.71-0.72).
+* NN- align methods (0.80-0.81 depending how average is taken and which alleles are taken into account) outperform SMM-align methods (0.75-0.78 depending how average is taken and which alleles are taken into account) and TEPITOPE (0.71-0.72).
 
 
