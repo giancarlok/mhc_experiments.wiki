@@ -12,15 +12,17 @@ http://www.cbs.dtu.dk/services/NetMHCpan-1.0/PONE2_796.pdf
 
 ## Method
 
-**Features:** 
-a) conventional sparse encoding for both: peptide and HLA pseudo-sequence
-b) BLOSUM encoding for both: peptide and HLA pseudo-sequence
-c) sparse encoding for peptide and BLOSUM encoding for HLA pseudo-sequence 
+**Features** 
+* conventional sparse encoding for both: peptide and HLA pseudo-sequence
+* BLOSUM encoding for both: peptide and HLA pseudo-sequence
+* sparse encoding for peptide and BLOSUM encoding for HLA pseudo-sequence 
 
 
-**Model:** 
+**Model** 
 
-conventional 3-layer FFN with 22-86 hidden units
+* conventional 3-layer FFN with 22-86 hidden units
+
+**Training**
 
 # netMHCpan-2.0
 
@@ -33,14 +35,16 @@ http://www.ncbi.nlm.nih.gov/pubmed/19002680
 
 ## Method
 
-**Features:**  (same as netMHCpan-1.0: only extended to non-human alleles)
-a) conventional sparse encoding for both: peptide and MHC pseudo-sequence
-b) BLOSUM encoding for both: peptide and MHC pseudo-sequence
-c) sparse encoding for peptide and BLOSUM encoding for MHC pseudo-sequence 
+**Features**  (same as netMHCpan-1.0: only extended to non-human alleles)
+* conventional sparse encoding for both: peptide and MHC pseudo-sequence
+* BLOSUM encoding for both: peptide and MHC pseudo-sequence
+* sparse encoding for peptide and BLOSUM encoding for MHC pseudo-sequence 
 
-**Model:** (same as netMHCpan-1.0)
+**Model** (same as netMHCpan-1.0)
 
-conventional 3-layer FFN with 22-86 hidden units.
+* conventional 3-layer FFN with 22-86 hidden units.
+
+**Training**
 
 # netMHCpan-3.0
 
@@ -53,13 +57,16 @@ https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-016-0288-x
 
 ## Method
 
-**Features:**
+**Features**
 
-9 mer reduction of peptides & BLOSUM encoding of both peptides and MHC pseudo-sequence:
-deletion or insertion length of the 9 mer reduction
-length & composition of PFR (peptide flanking region)
-peptide length L: L =< 8, L = 9, L = 10, L >= 11
+* 9 mer reduction of peptides 
+* BLOSUM encoding of both peptides and MHC pseudo-sequence:
+* deletion or insertion length of the 9 mer reduction
+* length & composition of PFR (peptide flanking region)
+* peptide length L: L =< 8, L = 9, L = 10, L >= 11
 
-**Model:** 
+**Model** 
 
-conventional 3-layer FFN with 56 or 66 hidden units. 
+* conventional 3-layer FFN with 56 or 66 hidden units. 
+
+**Training**
