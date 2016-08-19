@@ -13,15 +13,15 @@ http://www.ncbi.nlm.nih.gov/pubmed/26416257
 
 ##Method 
 
-###Features
+**Features**
 
-###Model
+**Model**
 
-###Training
+**Training**
 
-###Evaluation
+**Evaluation**
 
-##Data
+**Data**
 
 #netMHCIIpan-2.0
 
@@ -29,13 +29,13 @@ http://www.ncbi.nlm.nih.gov/pubmed/26416257
 
 ##Method 
 
-###Features
+**Features**
 
-###Model
+**Model**
 
-###Training
+**Training**
 
-###Evaluation
+**Evaluation**
 
 ##Data
 
@@ -49,12 +49,12 @@ http://www.ncbi.nlm.nih.gov/pubmed/23900783
 
 ##Method 
 
-###Features
+**Features**
 
-###Model
+**Model**
 
-###Training
+**Training**
 
-###Evaluation
+**Evaluation**
 
 ##Data
