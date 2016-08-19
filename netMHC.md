@@ -83,13 +83,13 @@ http://www.ncbi.nlm.nih.gov/pubmed/26515819
 * 9 mer reduction  & BLOSUM encoding: 9x20 =180 features  
 * deletion or insertion length of the 9 mer reduction
 * length & composition of PFR (peptide flanking region)
-* peptide length L: L \leq 8, L = 9, L = 10, L \geq 11
+* peptide length L: L =< 8, L = 9, L = 10, L >= 11
  
 **Model** 
 * conventional 3-layer FFN with 5 hidden units  
 
 **Training**
-* peptides are clustered into five subsets aka folds (by some yet mysterious method that was apparently described in the SMM-align paper). The motivation is to minimise peptide overlap between training and test set.
+* Peptides are clustered into five subsets aka folds (by some yet mysterious method that was apparently described in the SMM-align paper). The motivation is to minimise peptide overlap between training and test set.
 * Nested cross-validation: 
  * First fix one of the five folds, and look at the four remaining folds. 
  * Then for each subset of three folds of those four folds, train the 3-layer 5-hidden-unit neural network, and use the fourth fold as a "stopping set", resulting in an ensemble four neural networks. The ensemble is then applied to the fifth fold.
