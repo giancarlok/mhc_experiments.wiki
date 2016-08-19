@@ -29,13 +29,13 @@ http://www.ncbi.nlm.nih.gov/pubmed/14962912
 
 ## Method
 
-**Features:** 
+**Features** 
 * conventional sparse encoding: 9x20 = 180 features 
 * BLOSUM50 encoding: 9x20 = 180 features
 * Gibbs sampling: 9 features (optional: for comb II) 
 
-**Model:** 
-conventional 3-layer FFN with 2-10 hidden units
+**Model** 
+* conventional 3-layer FFN with 2-10 hidden units
 
 **Training**
 
@@ -78,12 +78,19 @@ http://www.ncbi.nlm.nih.gov/pubmed/26515819
 
 ## Method
 
-**Features:** 
+**Features** 
 * 9 mer reduction & conventional sparse encoding: 9x20 =180 features
 * 9 mer reduction  & BLOSUM encoding: 9x20 =180 features  
 * deletion or insertion length of the 9 mer reduction
 * length & composition of PFR (peptide flanking region)
 * peptide length L: L \leq 8, L = 9, L = 10, L \geq 11
  
-**Model:** 
-conventional 3-layer FFN with 5 hidden units  
+**Model** 
+* conventional 3-layer FFN with 5 hidden units  
+
+**Training**
+* peptides are clustered into five subsets aka folds (by some yet mysterious method that was apparently described in the SMM-align paper). The motivation is to minimise peptide overlap between training and test set.
+* Nested cross-validation: 
+ * First fix one of the five folds, and look at the four remaining folds. 
+ * Then for each subset of three folds of those four folds, train the 3-layer 5-hidden-unit neural network, and use the fourth fold as a "stopping set", resulting in an ensemble four neural networks. The ensemble is then applied to the fifth fold.
+ * Do this for every fold of those five folds.   
