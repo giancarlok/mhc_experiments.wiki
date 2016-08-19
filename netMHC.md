@@ -89,7 +89,8 @@ http://www.ncbi.nlm.nih.gov/pubmed/26515819
 * conventional 3-layer FFN with 5 hidden units  
 
 **Training**
-* _Hobohm1 5-clustering_: Peptides are clustered into five subsets (aka folds) by a Hobohm1 type algorithm. The motivation is to minimise peptide overlap between training and test set:
+* _Hobohm1 five-clustering_: 
+Peptides are clustered into five subsets (aka folds) by a Hobohm1-type algorithm. The motivation is to minimise peptide overlap between training and test set:
  * For a given allele, go through the set of all peptides in the data one by one. Every peptide will either put in our "NR list" of non-redundant peptides, or will be put into a cluster attributed to a peptide already belonging to the "NR list". 
  * If the peptide has no common 9 mer with any peptide already in the list, then the peptide is added to the list. Otherwise it is added to the cluster attributed to the first peptide in the list with which it has a common 9 mer. 
  * Next all peptides in the NR list (together with their cluster members) are split into five subsets. This doesn't necessarily guarantee that there is no 9 mer overlap in between elements of two distinct clusters, but apparently the overlap is small (along the lines of 0.5%-2%).
