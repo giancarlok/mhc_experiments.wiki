@@ -22,6 +22,8 @@ One uses the classical AUC score, where IC50 scores below 500 are being classifi
 
 # Plot 
 
+
+
 # Observation 
 
-One clearly sees that LSTM has strong tendency to overfit (despite the dropout before the output layer), and that a classical neural network is performing slightly better, even though some information has been lost using the `mer_index_encoding`. Thus our conclusion is that one should try more aggressive regularisation techniques on the LSTM, such as dropout on recurrent layer, or input layer. 
+One clearly sees that LSTM has strong tendency to overfit (despite the dropout before the output layer), and that a classical neural network is performing slightly better, even though some information has been lost using the `kmer_index_encoding`. Thus our conclusion is that one should try more aggressive regularisation techniques on the LSTM, such as dropout on recurrent layer, or input layer. 
