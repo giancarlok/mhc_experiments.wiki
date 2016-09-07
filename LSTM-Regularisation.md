@@ -17,3 +17,6 @@ Based on the analysis comparing test and training performances between a classic
 # Observation 
 
 We see that even after 40 epochs, the regularised models still have the potential to improve on the test set, whereas "LSTM00" clearly goes down before 40 epochs.   
+
+# I Python notebook 
+
