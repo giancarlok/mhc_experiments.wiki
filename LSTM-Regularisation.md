@@ -4,11 +4,11 @@ Based on the analysis comparing test and training performances between a classic
 
 # Plot - test set
 
-
+![](https://raw.githubusercontent.com/giancarlok/mhc_experiments/master/Screen%20Shot%202016-09-07%20at%2016.02.58.png)
 
 # Plot - training set 
 
-
+![](https://raw.githubusercontent.com/giancarlok/mhc_experiments/master/Screen%20Shot%202016-09-07%20at%2016.03.07.png)
 
 # Observation 
 
